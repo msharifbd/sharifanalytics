@@ -149,20 +149,20 @@
 \contentsline {section}{\numberline {4.26}R}{177}{section.4.26}%
 \contentsline {section}{\numberline {4.27}Python}{179}{section.4.27}%
 \contentsline {subsection}{\numberline {4.27.1}Box Plot}{180}{subsection.4.27.1}%
-\contentsline {section}{\numberline {4.28}R}{180}{section.4.28}%
-\contentsline {section}{\numberline {4.29}Python}{183}{section.4.29}%
-\contentsline {subsection}{\numberline {4.29.1}Scatter Plot}{188}{subsection.4.29.1}%
-\contentsline {section}{\numberline {4.30}R}{188}{section.4.30}%
-\contentsline {section}{\numberline {4.31}Python}{189}{section.4.31}%
-\contentsline {subsection}{\numberline {4.31.1}Regression Plot}{190}{subsection.4.31.1}%
-\contentsline {section}{\numberline {4.32}R}{190}{section.4.32}%
-\contentsline {section}{\numberline {4.33}Python}{192}{section.4.33}%
-\contentsline {section}{\numberline {4.34}Exercises \# 01}{197}{section.4.34}%
-\contentsline {section}{\numberline {4.35}Interactive Visualization}{197}{section.4.35}%
-\contentsline {section}{\numberline {4.36}R}{198}{section.4.36}%
-\contentsline {section}{\numberline {4.37}Python}{201}{section.4.37}%
-\contentsline {section}{\numberline {4.38}Plotnine}{202}{section.4.38}%
-\contentsline {section}{\numberline {4.39}Exercises \# 02}{203}{section.4.39}%
+\contentsline {section}{\numberline {4.28}R}{181}{section.4.28}%
+\contentsline {section}{\numberline {4.29}Python}{184}{section.4.29}%
+\contentsline {subsection}{\numberline {4.29.1}Scatter Plot}{189}{subsection.4.29.1}%
+\contentsline {section}{\numberline {4.30}R}{189}{section.4.30}%
+\contentsline {section}{\numberline {4.31}Python}{190}{section.4.31}%
+\contentsline {subsection}{\numberline {4.31.1}Regression Plot}{191}{subsection.4.31.1}%
+\contentsline {section}{\numberline {4.32}R}{191}{section.4.32}%
+\contentsline {section}{\numberline {4.33}Python}{193}{section.4.33}%
+\contentsline {section}{\numberline {4.34}Exercises \# 01}{198}{section.4.34}%
+\contentsline {section}{\numberline {4.35}Interactive Visualization}{198}{section.4.35}%
+\contentsline {section}{\numberline {4.36}R}{199}{section.4.36}%
+\contentsline {section}{\numberline {4.37}Python}{202}{section.4.37}%
+\contentsline {section}{\numberline {4.38}Plotnine}{203}{section.4.38}%
+\contentsline {section}{\numberline {4.39}Exercises \# 02}{204}{section.4.39}%
 \contentsline {chapter}{\numberline {5}Dashboard for Visualization}{205}{chapter.5}%
 \contentsline {section}{\numberline {5.1}What is Dashboard?}{205}{section.5.1}%
 \contentsline {section}{\numberline {5.2}Importance of Dashboard}{206}{section.5.2}%
@@ -242,7 +242,7 @@
 \contentsline {section}{\numberline {7.29}Python}{313}{section.7.29}%
 \contentsline {section}{\numberline {7.30}Time Series Analysis}{315}{section.7.30}%
 \contentsline {section}{\numberline {7.31}Conclusion}{315}{section.7.31}%
-\contentsline {section}{Exercises}{315}{section*.66}%
+\contentsline {section}{Exercises}{315}{section*.67}%
 \contentsline {chapter}{\numberline {8}Prescriptive Analytics in Accounting}{317}{chapter.8}%
 \contentsline {section}{\numberline {8.1}Decision Analysis}{317}{section.8.1}%
 \contentsline {section}{\numberline {8.2}Optimization Techniques}{317}{section.8.2}%
@@ -357,7 +357,7 @@
 \contentsline {section}{\numberline {15.1}Emerging Technologies}{443}{section.15.1}%
 \contentsline {section}{\numberline {15.2}Trends \& Predictions}{443}{section.15.2}%
 \contentsline {section}{\numberline {15.3}Preparing for the Future Accounting Analytics}{443}{section.15.3}%
-\contentsline {part}{Appendices}{445}{section*.86}%
+\contentsline {part}{Appendices}{445}{section*.87}%
 \def \@chapapp {\appendixname }
 \contentsline {chapter}{\numberline {A}A Primer on Python}{445}{appendix.A}%
 \contentsline {section}{\numberline {A.1}What is Python?}{445}{appendix.A.1}%
@@ -385,7 +385,7 @@
 \contentsline {subsection}{\numberline {A.6.3}User Defined Function (Named Function)}{461}{subsection.A.6.3}%
 \contentsline {subsection}{\numberline {A.6.4}Anonymous (Lambda) Function}{462}{subsection.A.6.4}%
 \contentsline {section}{\numberline {A.7}Conclusions}{463}{appendix.A.7}%
-\contentsline {section}{Exercises}{463}{section*.89}%
+\contentsline {section}{Exercises}{463}{section*.90}%
 \contentsline {chapter}{\numberline {B}A Primer on R}{465}{appendix.B}%
 \contentsline {section}{\numberline {B.1}What is R?}{465}{appendix.B.1}%
 \contentsline {section}{\numberline {B.2}Packages in R}{465}{appendix.B.2}%
@@ -406,7 +406,7 @@
 \contentsline {subsection}{\numberline {B.7.3}User Defined Functions}{486}{subsection.B.7.3}%
 \contentsline {subsection}{\numberline {B.7.4}Anonymous Functions}{487}{subsection.B.7.4}%
 \contentsline {section}{\numberline {B.8}Conclusions}{488}{appendix.B.8}%
-\contentsline {section}{Exercises}{488}{section*.95}%
-\contentsline {chapter}{References}{489}{section*.95}%
+\contentsline {section}{Exercises}{488}{section*.96}%
+\contentsline {chapter}{References}{489}{section*.96}%
 \contentsfinish 
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

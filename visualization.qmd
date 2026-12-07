@@ -655,6 +655,11 @@ plt.ylabel("Total Bill")
 
 ### Box Plot
 
+A boxplot (also known as a box-and-whisker plot) is a standardized visual tool used in statistics to display the distribution, central tendency, and spread of a dataset through its five-number summary: the minimum, first quartile (Q1)), median (Q2), third quartile (Q3), and maximum. The central rectangular "box" spans from the first to the third quartile—representing the interquartile range (IQR), where the middle 50% of the data lies—with a line inside indicating the median. Extending from both ends of the box are "whiskers" that stretch to the smallest and largest values within a standard range (typically \(1.5 \times \text{IQR}\)), while any data points falling beyond these whiskers are plotted individually as dots to highlight potential outliers. This compact layout makes boxplots especially effective for quickly assessing data skewness and comparing distributions across multiple groups side by side. @fig-boxplot-1 illustrates a boxplot.
+
+
+![Box Plot](images/fig-boxplot-1.png){#fig-boxplot-1 fig-align="center" width="80%"}
+
 ::: panel-tabset
 ## R
 

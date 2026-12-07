@@ -1,1 +1,1 @@
-Sitemap: https://analyticsforaccountingdata.netlify.app/sitemap.xml
+Sitemap: https:github.io/sitemap.xml

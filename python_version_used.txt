@@ -1,1 +1,0 @@
-Python version 3.11.1 is used to develop the book. 

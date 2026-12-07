@@ -1,8 +1,0 @@
-/.quarto/
-.Renviron
-.Rprofile
-.env
-
-**/*.quarto_ipynb
-accounting_analytics_book/
-*.quarto_ipynb_*

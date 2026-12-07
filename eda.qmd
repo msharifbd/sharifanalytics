@@ -3,28 +3,19 @@ title: "Exploratory Data Analysis (EDA)"
 format: html
 ---
 
-### Learning Objectives of the Chapter {.unnumbered}
-
-::: {.callout-note title = "Learning Objectives" collapse = "true"}
-
-
-::: {style="text-align: justify"}
+::: {.callout-note}
+## Learning Objectives
 At the End of the Chapter, Students should be Able to -
 
--   Learn about the purpose of Exploratory Data Analysis (EDA)
-
--   Understand different techniques of transforming and cleaning data
-
--   Learn about Different R and Python Packages for EDA
-
--   Understand how to use six verbs for EDA
-
--   Perform EDA on some real world data sets
-
--   Learn about how to interpret results from EDA
+- Learn about the purpose of Exploratory Data Analysis (EDA)
+- Understand different techniques of transforming and cleaning data
+- Learn about Different R and Python Packages for EDA
+- Understand how to use six verbs for EDA
+- Perform EDA on some real world data sets
+- Learn about how to interpret results from EDA
 :::
 
-::: 
+
 
 ## Introduction
 
@@ -416,10 +407,11 @@ tidyverse_pandas = tibble::tribble(
 # These are R code to prepare Table 2 using KableExtra 
 # install.packages("kableExtra")
 library(kableExtra)
+options(kableExtra.latex.load_packages = FALSE)
 kbl(tidyverse_pandas, booktabs = TRUE 
     #,caption = "Tidyverse and Pandas Equivalent Functions"
     ) %>% 
-  kable_styling(latex_options = c ('striped', 'hold_positions'))
+  kable_styling(latex_options = c ('striped', 'hold_positions'), full_width = FALSE)
 ```
 
 ### 1st Verb - filter () Function
@@ -1019,10 +1011,10 @@ examp = airquality |>
 #| tbl-cap: Which Format - Long or Wide 
 #| echo: false
 #| warning: false
-
+options(kableExtra.latex.load_packages = FALSE)
 kbl(examp, booktabs = TRUE 
     ) %>% 
-  kable_styling(latex_options = c ('striped', 'hold_positions'))
+  kable_styling(latex_options = c ('striped', 'hold_positions'), full_width = FALSE)
 ```
 
 ### Long-to-Wide Format
@@ -1164,10 +1156,10 @@ df_join <- tribble(
 #| tbl-cap: Joining Functions - dplyr vs pandas  
 #| echo: false
 #| warning: false
-
+options(kableExtra.latex.load_packages = FALSE)
 kbl(df_join, booktabs = TRUE 
     ) %>% 
-  kable_styling(latex_options = c ('striped', 'hold_positions'))
+  kable_styling(latex_options = c ('striped', 'hold_positions'), full_width = FALSE)
 ```
 :::
 

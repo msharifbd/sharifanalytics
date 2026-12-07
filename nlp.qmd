@@ -3,23 +3,17 @@ title: "Natural Language Processing (NLP)"
 format: html
 ---
 
-### Learning Objectives of the Chapter {.unnumbered}
-
-::: {.callout-note title = "Learning Objectives" collapse = "true"}
-
-::: {style="text-align: justify"}
+::: {.callout-note}
+## Learning Objectives
 At the End of the Chapter, Students should be Able to -
 
--   Learn about What Natural Language Processing (NLP) is 
-
--   Understand the Importance and Difference Concepts of NLP
-
--   Learn about Different R and Python Packages for NLP
-
--   Perform Some NLP on Text Data 
+- Learn about What Natural Language Processing (NLP) is 
+- Understand the Importance and Difference Concepts of NLP
+- Learn about Different R and Python Packages for NLP
+- Perform Some NLP on Text Data 
 :::
 
-::: 
+ 
 
 ## Introduction 
 ::: {style="text-align: justify"}
@@ -505,7 +499,7 @@ print(last_hidden_states)
 ::: {style="text-align: justify"}
     Topic Modeling is a technique in NLP that tries to identify or extract semantic patterns or topic from a collection of documents. In other words, topic modeling helps to idenfity the cluster of words that appear together often and ultimately, they can be grouped into topics. For example, imagine an auditor is reveiwing important contracts of the client to test some management assertions, but before starting collecting evident to test the assertion, the auditor needs to understand the main themes of those contracts. Topic modeling can be used to figure out the themes (topics) based on the words used in the contracts. @fig-topicmodeling shows the general process of how topic modeling works.   
 
-![Topic Modeling](images/topic-modeling.avif){#fig-topicmodeling}
+![Topic Modeling](images/topic-modeling.png){#fig-topicmodeling}
 
     There are two commonly used methods for topic modeling. They include - Latent Semantic Analysis (LSA) and Latent Dirichlet Allocation (LDA). LSA assumes that words with similar meaning will appear in similar documents. LSA uses mathmatical techniques to reduce the dimensionality of the data, but LDA is a proabilistic technique, which assumes documents contain topics and topics contain words.  
 

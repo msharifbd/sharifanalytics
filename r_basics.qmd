@@ -3,23 +3,16 @@ title: "A Primer on R"
 format: html
 ---
 
-## Learning Objectives of the Appendix {.unnumbered}
-
-::: {.callout-note title = "Learning Objectives" collapse = "false"}
-
-::: {style="text-align: justify"}
+::: {.callout-note}
+## Learning Objectives
 At the End of the Appendix, Students should be Able to -
 
--   Gain an Understanding about R
-
--   Gain an Understanding about the Data Types and Data Structures in R
-
--   Gain an Understanding about Indexing and Slicing of vectors and Data Frames, and Mathematical Operations on them
-
--   Gain an Understanding about `for` Loop function, `map` function, and User Defined Function, and Anonymous Function in R
+- Gain an Understanding about R
+- Gain an Understanding about the Data Types and Data Structures in R
+- Gain an Understanding about Indexing and Slicing of vectors and Data Frames, and Mathematical Operations on them
+- Gain an Understanding about `for` Loop function, `map` function, and User Defined Function, and Anonymous Function in R
 :::
 
-:::
 
 ## What is R?
 

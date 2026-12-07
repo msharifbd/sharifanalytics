@@ -4,27 +4,18 @@ format: html
 editor: source
 ---
 
-### Learning Objectives of the Chapter {.unnumbered}
-
-::: {.callout-note title = "Learning Objectives" collapse = "true"}
-
-::: {style="text-align: justify"}
+::: {.callout-note}
+## Learning Objectives
 At the End of the Chapter, Students should be Able to -
 
--   Learn about Linear Regression
-
--   Identify Linear Relation between Variables
-
--   Build Linear Regression Model between Variables
-
--   Learn about How to Evaluate the Fitness of Linear Models
-
--   Evaluate the Assumptions of Linear Regressions
-
--   Build Multiple Regression Models and Evaluate them
+- Learn about Linear Regression
+- Identify Linear Relation between Variables
+- Build Linear Regression Model between Variables
+- Learn about How to Evaluate the Fitness of Linear Models
+- Evaluate the Assumptions of Linear Regressions
+- Build Multiple Regression Models and Evaluate them
 :::
 
-::: 
 
 ::: {style="text-align: justify"}
 ## Introduction
@@ -505,7 +496,7 @@ plt.show()
 
      There must be a linear relationship between the outcome variable (y) and predictors (x). @fig-assump1 shows what we want to see and @fig-r-assump1 and @fig-py-assump1 show what we see from one of our models.
 
-![Assumption 1- What We Want to See](images/Linear_Reg_Assump1.webp){#fig-assump1 fig-align="center"}
+![Assumption 1- What We Want to See](images/Linear_Reg_Assump1.png){#fig-assump1 fig-align="center"}
 
 ::: panel-tabset
 ## R
@@ -655,7 +646,7 @@ durbin_watson(slr_sm_model_ko.resid)
 
      Finally, testing the assumption - errors are independent from each other and predictors - requires the knowledge of study design and data collection to establish the validity of this assumption. Violation of this assumption is also called **endogeneity** problem of the model, which is the same as assumption 6 - No Endogeneity below.
 
-![Assumption 3- What We Want to See](images/Linear_Reg_Assump3.webp){#fig-assump3 fig-align="center"}
+![Assumption 3- What We Want to See](images/Linear_Reg_Assump3.png){#fig-assump3 fig-align="center"}
 
 ::: panel-tabset
 ## R
@@ -1108,6 +1099,8 @@ $epsilon_{it}$ is the error term, which includes all other unobserved factors th
 library(AER)
 library(modelsummary)
 library(kableExtra)
+options(kableExtra.latex.load_packages = FALSE)
+
 library(fixest)
 data("Grunfeld", package = "AER")
 
@@ -1157,7 +1150,7 @@ statistic = 'statistic'
 ) |>
 # The line below is for styling the table, not necessary for regression table
 #kableExtra::kbl() |>
-kable_styling(full_width = TRUE) |>
+kable_styling(full_width = FALSE) |>
 row_spec(c(6,9), extra_css = "border-bottom: 1.25px solid") |>
 footnote('In all models both firm and year fixed effects are controlled and in models 2 and 3 starndard errors are clustered by firm (one-way cluster) and firm and year (two-way cluster) respectively. The numbers in parentheses indicate t values.')
 
@@ -1268,6 +1261,7 @@ models_r[["Model5"]] = feols(tip ~ total_bill+size+Gender+smoker+time+day_Thur +
 ```{r}
 #| warning: false 
 # Regression Table
+options(kableExtra.latex.load_packages = FALSE)
 modelsummary(models_r, fmt = 2,
               estimate = "{estimate}{stars}",
               statistic = "statistic"
@@ -1276,7 +1270,7 @@ modelsummary(models_r, fmt = 2,
               ,output = "kableExtra"
             ) |> 
   footnote('Numbers in parentheses are t values.') |> 
-  kable_styling(full_width = TRUE)
+  kable_styling(full_width = FALSE)
 
 ```
 

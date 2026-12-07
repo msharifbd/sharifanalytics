@@ -3,27 +3,18 @@ title: "Data Management in Accounting"
 format: html
 ---
 
-### Learning Objectives of the Chapter {.unnumbered}
-
-::: {.callout-note title = "Learning Objectives" collapse = "true"}
-
-::: {style="text-align: justify"}
+::: {.callout-note}
+## Learning Objectives
 At the End of the Chapter, Students should be Able to -
 
--   Gain an understanding about data management and its importance
-
--   Understand the Concepts of Relational Database
-
--   Develop a database using a Database Management System (DBMS)
-
--   Connect Analytics Platforms Such as R or Python to the database and retrieve data
-
--   Gain an understanding about Online Analytical Processing (OLAP) DBMS
-
--   Create and Use OLAP DBMS
+- Gain an understanding about data management and its importance
+- Understand the Concepts of Relational Database
+- Develop a database using a Database Management System (DBMS)
+- Connect Analytics Platforms Such as R or Python to the database and retrieve data
+- Gain an understanding about Online Analytical Processing (OLAP) DBMS
+- Create and Use OLAP DBMS
 :::
 
-::: 
 
 ## Data Management
 
@@ -202,7 +193,7 @@ These steps should ensure that you are connected to the database.
 
 -   Step \# 01 - Press `Command + Spacebar`, then type `Terminal` and hit Enter button.
 
-![Search Bar on Mac](images/terminal_mac.webp)
+![Search Bar on Mac](images/terminal_mac.png)
 
 -   Step \# 02 - type `cd /Library/PostgreSQL/16/bin` on the terminal and hit enter on the keyboard
 

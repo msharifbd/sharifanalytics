@@ -4,24 +4,17 @@ format: html
 editor: source 
 ---
 
-### Learning Objectives of the Chapter {.unnumbered}
-
-::: {.callout-note title = "Learning Objectives" collapse = "false"}
-::: {style="text-align: justify"}
+::: {.callout-note}
+## Learning Objectives
 At the End of the Chapter, Students should be Able to -
 
--   Learn about the Nature of Machine Learning (ML)
-
--   Recognize the Importance of Machine Learning in Accounting & Auditing
-
--   Understand Different Types of Machine Learning
-
--   Learn about Different Kinds of Machine Learning Algorithms
-
--   Build Some Machine Learning Models and Evaluate their Performance
+- Learn about the Nature of Machine Learning (ML)
+- Recognize the Importance of Machine Learning in Accounting & Auditing
+- Understand Different Types of Machine Learning
+- Learn about Different Kinds of Machine Learning Algorithms
+- Build Some Machine Learning Models and Evaluate their Performance
 :::
 
-::: 
 
 ```{python}
 #| include: false
@@ -55,7 +48,7 @@ At the End of the Chapter, Students should be Able to -
 ::: {style="text-align: justify"}
      Machine learning can be categorized into different types based on the the nature of learning process and the type of data it used. Usually, ML can be categorized into three types - supervised, unsupervised, and reinforcement learning. @fig-mltypes shows different types of machine learning. Which types of machine learning we use depends on the questions being asked, and on whether the data contains a known outcome to learn from.
 
-![Machine Learning Types](images/ml-types.webp){#fig-mltypes}
+![Machine Learning Types](images/ml-types.png){#fig-mltypes}
 
 ### Supervised Machine Learning
      In supervised learning, the algorithm learns from **labeled data**: each observation includes input variables (features) and a known outcome (the label or target). The algorithm searches for a relationship between the two, then uses it to predict the outcome for new observations where the label is unknown. The process resembles learning with an answer key. The model makes predictions, compares them with the known answers, and adjusts until its errors are acceptably small.
@@ -93,8 +86,17 @@ Common unsupervised tasks include:
 
      Reinforcement learning (RL) differs in kind from the first two. Here an **agent** learns by interacting with an **environment**. At each step the agent observes the current situation (the state), chooses an action, and receives a reward or penalty. The agent's goal is to learn a policy, a rule for choosing actions, that maximizes cumulative reward over time. There is no dataset of correct answers. The agent learns through trial and error, and actions taken now can affect rewards far in the future. @fig-reinforcementlearning shows a video of an example of reinforcement learning.
 
+::: {.content-visible unless-format="pdf"}
 ![An Example of Reinforcement Learning](VIDEO/LEARNING SYSTEMS.mp4){#fig-reinforcementlearning fig-align="center"}
+:::
 
+::: {.content-visible when-format="pdf"}
+::: {#fig-reinforcementlearning}
+*Video: An Example of Reinforcement Learning (available in the [online version](https://analyticsforaccountingdata.netlify.app/machine_learning) of the book).*
+
+An Example of Reinforcement Learning
+:::
+:::
 
 
      This makes RL a natural fit for sequential decision problems in which each choice changes the situation that follows. Potential accounting and finance applications include:

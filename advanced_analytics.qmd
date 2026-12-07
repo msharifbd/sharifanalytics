@@ -3,24 +3,15 @@ title: "Web Scraping and Textual Analytics"
 format: html
 ---
 
-### Learning Objectives of the Chapter {.unnumbered}
-
-::: {.callout-note title = "Learning Objectives" collapse = "true"}
-
-
-::: {style="text-align: justify"}
+::: {.callout-note}
+## Learning Objectives
 At the End of the Chapter, Students should be Able to -
 
--   Gain an Understanding about Web Scraping and Its Importance
-
--   Understand the Website Structures for Web Scraping
-
--   Use Python Modules to Scrape Websites
-
--   Scrape `EDGAR` Website to Extract Quantitative and Qualitative Data of Different Companies
+- Gain an Understanding about Web Scraping and Its Importance
+- Understand the Website Structures for Web Scraping
+- Use Python Modules to Scrape Websites
+- Scrape `EDGAR` Website to Extract Quantitative and Qualitative Data of Different Companies
 :::
-
-::: 
 
 ## What is Web Scraping?
 
@@ -269,7 +260,16 @@ soup.find("p", class_="story").get_text()
 ::: {style="text-align: justify"}
      We have mastered some basic knowledge of Beautifulsoup. Therefore, it is now time to put our knowledge into practice. We are going to parse a [website](https://books.toscrape.com/catalogue/page-1.html), which includes information about books. We would like to extract some data from the website. The data include - book url, title of the book, ratings of the book, price, and availability of the book. Before we start scraping the website, we need to identify the tags or CSS selectors that are relevant for our targeted data. @fig-webscrapeExample shows how we can identify the tags or selectors relevant for our search. We should hover our cursor over the information that we plan to extract and then click right button of the mouse (on Windows) and click `"inspect"`. Then we can see all tags and CSS selectors and other tags of the website. @fig-webscrapeExample visualizes the whole process.
 
+
+::: {.content-visible unless-format="pdf"}
 ![How to Find the HTML tags and CSS Class](images/first_webscraping2.gif){#fig-webscrapeExample}
+:::
+
+::: {.content-visible when-format="pdf"}
+![How to Find the HTML tags and CSS Class](images/first_webscraping2.png){#fig-webscrapeExample}
+:::
+
+
 
      First, we need to import necessary python modules. We use `requests` module to get the website information.
 

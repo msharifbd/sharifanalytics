@@ -1,0 +1,412 @@
+\ttl@starttoc {default@1}
+\ttl@change@i {\@ne }{chapter}{0pt}{\vspace {0pt}}{\contentslabel {1.5em}}{}{\titlerule *[0.5pc]{.}\contentspage }\relax 
+\ttl@change@v {chapter}{}{}{}\relax 
+\contentsline {chapter}{Welcome}{1}{Doc-Start}%
+\contentsline {chapter}{Preface}{3}{Doc-Start}%
+\contentsline {chapter}{About the Book}{5}{Doc-Start}%
+\contentsline {chapter}{About the Author}{7}{Doc-Start}%
+\contentsline {chapter}{How to Read the Book}{9}{Doc-Start}%
+\contentsline {chapter}{Acknowledgment}{11}{Doc-Start}%
+\contentsline {part}{\numberline {I}Part I: Introduction to Accounting Analytics}{13}{part.1}%
+\contentsline {chapter}{\numberline {1}Overview of Accounting Analytics}{15}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Data Analytics \& Big Data}{15}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Big Data Spectrum}{18}{subsection.1.1.1}%
+\contentsline {section}{\numberline {1.2}Importance of Data Analytics in Accounting}{19}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Data Analytics in Financial Accounting}{20}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Data Analytics in Management Accounting}{21}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Data Analytics in Auditing}{22}{subsection.1.2.3}%
+\contentsline {subsection}{\numberline {1.2.4}Data Analytics in Tax Accounting}{23}{subsection.1.2.4}%
+\contentsline {section}{\numberline {1.3}Types of Data Analytics}{24}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Descriptive Analytics}{24}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Diagnostic Analytics}{25}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Predictive Analytics}{25}{subsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.3.4}Prescriptive Analytics}{26}{subsection.1.3.4}%
+\contentsline {section}{\numberline {1.4}Data Analytics Processes}{26}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Defining the Questions}{26}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Collecting the Data}{26}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Cleaning the Data}{27}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}Analyzing the Data}{27}{subsection.1.4.4}%
+\contentsline {subsection}{\numberline {1.4.5}Sharing Your Results}{27}{subsection.1.4.5}%
+\contentsline {section}{\numberline {1.5}Analytics Mindset}{27}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Ask the Right Questions}{28}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Extract, Transform, and Load Relevant Data (The ETL Process)}{28}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}Apply Appropriate Data Analytics Techniques}{29}{subsection.1.5.3}%
+\contentsline {subsection}{\numberline {1.5.4}Interpret and Share the Results}{30}{subsection.1.5.4}%
+\contentsline {section}{\numberline {1.6}Data Analytics Skillset}{30}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Roles in Data, Analytics, and AI}{31}{section.1.7}%
+\contentsline {chapter}{\numberline {2}Foundations of Accounting Data}{35}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Types of Accounting Data}{35}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Data Sources and Collection Methods}{35}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Data Quality \& Integrity}{35}{section.2.3}%
+\contentsline {part}{\numberline {II}Part II: Data Exploration and Management}{45}{part.2}%
+\contentsline {chapter}{\numberline {3}Exploratory Data Analysis (EDA)}{47}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{47}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Data Collection \& Importing}{48}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Data Cleaning}{48}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Packages for Exploratory Data Analysis (EDA)}{48}{section.3.4}%
+\contentsline {section}{\numberline {3.5}dplyr}{48}{section.3.5}%
+\contentsline {section}{\numberline {3.6}pandas}{48}{section.3.6}%
+\contentsline {section}{\numberline {3.7}polars}{48}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Importing the Dataset}{49}{section.3.8}%
+\contentsline {section}{\numberline {3.9}dplyr}{49}{section.3.9}%
+\contentsline {section}{\numberline {3.10}pandas}{49}{section.3.10}%
+\contentsline {section}{\numberline {3.11}polars}{49}{section.3.11}%
+\contentsline {section}{\numberline {3.12}Meta Data}{49}{section.3.12}%
+\contentsline {section}{\numberline {3.13}dplyr}{49}{section.3.13}%
+\contentsline {section}{\numberline {3.14}Pandas}{52}{section.3.14}%
+\contentsline {section}{\numberline {3.15}polars}{56}{section.3.15}%
+\contentsline {section}{\numberline {3.16}Cleaning the Dataset}{60}{section.3.16}%
+\contentsline {section}{\numberline {3.17}dplyr}{60}{section.3.17}%
+\contentsline {section}{\numberline {3.18}panads}{62}{section.3.18}%
+\contentsline {section}{\numberline {3.19}polars}{63}{section.3.19}%
+\contentsline {subsection}{\numberline {3.19.1}Changing the Types of Variables}{65}{subsection.3.19.1}%
+\contentsline {section}{\numberline {3.20}dplyr}{65}{section.3.20}%
+\contentsline {section}{\numberline {3.21}pandas}{68}{section.3.21}%
+\contentsline {section}{\numberline {3.22}polars}{70}{section.3.22}%
+\contentsline {section}{\numberline {3.23}Some Other Useful Functions}{71}{section.3.23}%
+\contentsline {section}{\numberline {3.24}dplyr}{71}{section.3.24}%
+\contentsline {section}{\numberline {3.25}pandas}{72}{section.3.25}%
+\contentsline {section}{\numberline {3.26}polars}{72}{section.3.26}%
+\contentsline {section}{\numberline {3.27}Six Verbs for EDA}{74}{section.3.27}%
+\contentsline {subsection}{\numberline {3.27.1}1st Verb - filter () Function}{74}{subsection.3.27.1}%
+\contentsline {section}{\numberline {3.28}dplyr}{75}{section.3.28}%
+\contentsline {section}{\numberline {3.29}pandas}{79}{section.3.29}%
+\contentsline {section}{\numberline {3.30}polars}{84}{section.3.30}%
+\contentsline {subsection}{\numberline {3.30.1}2nd Verb - arrange () Function}{88}{subsection.3.30.1}%
+\contentsline {section}{\numberline {3.31}dplyr}{89}{section.3.31}%
+\contentsline {section}{\numberline {3.32}pandas}{91}{section.3.32}%
+\contentsline {section}{\numberline {3.33}polars}{92}{section.3.33}%
+\contentsline {subsection}{\numberline {3.33.1}3rd Verb - select () Function}{95}{subsection.3.33.1}%
+\contentsline {section}{\numberline {3.34}dplyr}{95}{section.3.34}%
+\contentsline {section}{\numberline {3.35}pandas}{101}{section.3.35}%
+\contentsline {section}{\numberline {3.36}polars}{110}{section.3.36}%
+\contentsline {subsection}{\numberline {3.36.1}4th Verb - rename () Function}{116}{subsection.3.36.1}%
+\contentsline {section}{\numberline {3.37}dplyr}{116}{section.3.37}%
+\contentsline {section}{\numberline {3.38}pandas}{117}{section.3.38}%
+\contentsline {section}{\numberline {3.39}polars}{117}{section.3.39}%
+\contentsline {subsection}{\numberline {3.39.1}5th Verb - mutate () Function}{118}{subsection.3.39.1}%
+\contentsline {section}{\numberline {3.40}dplyr}{118}{section.3.40}%
+\contentsline {section}{\numberline {3.41}pandas}{119}{section.3.41}%
+\contentsline {section}{\numberline {3.42}polars}{121}{section.3.42}%
+\contentsline {subsection}{\numberline {3.42.1}6th Verbs - group\_by () and summarize () Functions}{122}{subsection.3.42.1}%
+\contentsline {section}{\numberline {3.43}dplyr}{123}{section.3.43}%
+\contentsline {section}{\numberline {3.44}pandas}{124}{section.3.44}%
+\contentsline {section}{\numberline {3.45}polars}{127}{section.3.45}%
+\contentsline {section}{\numberline {3.46}Reshaping Data}{127}{section.3.46}%
+\contentsline {subsection}{\numberline {3.46.1}Long-to-Wide Format}{129}{subsection.3.46.1}%
+\contentsline {section}{\numberline {3.47}tidyr}{129}{section.3.47}%
+\contentsline {section}{\numberline {3.48}pandas}{130}{section.3.48}%
+\contentsline {section}{\numberline {3.49}polars}{131}{section.3.49}%
+\contentsline {subsection}{\numberline {3.49.1}Wide-to-Long Format}{132}{subsection.3.49.1}%
+\contentsline {section}{\numberline {3.50}tidyr}{132}{section.3.50}%
+\contentsline {section}{\numberline {3.51}pandas}{134}{section.3.51}%
+\contentsline {section}{\numberline {3.52}polars}{135}{section.3.52}%
+\contentsline {section}{\numberline {3.53}Merging Datasets}{135}{section.3.53}%
+\contentsline {section}{\numberline {3.54}dplyr}{137}{section.3.54}%
+\contentsline {section}{\numberline {3.55}pandas}{140}{section.3.55}%
+\contentsline {section}{\numberline {3.56}polars}{143}{section.3.56}%
+\contentsline {section}{\numberline {3.57}Conclusions}{146}{section.3.57}%
+\contentsline {chapter}{\numberline {4}Data Visualization}{149}{chapter.4}%
+\contentsline {section}{\numberline {4.1}What is Visualization?}{149}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Importance of Visualization}{149}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Visualization Packages in R and Python}{150}{section.4.3}%
+\contentsline {section}{\numberline {4.4}R}{150}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Python}{151}{section.4.5}%
+\contentsline {section}{\numberline {4.6}ggplot - Grammar of Graphics}{151}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Types of Visualization}{152}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Bar Diagram (Bar Plot)}{152}{subsection.4.7.1}%
+\contentsline {subsubsection}{\numberline {4.7.1.1}One Categorical Variable}{152}{subsubsection.4.7.1.1}%
+\contentsline {section}{\numberline {4.8}R}{152}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Python}{153}{section.4.9}%
+\contentsline {subsubsection}{\numberline {4.9.0.1}One Categorical Variable and One Continuous Variable}{154}{subsubsection.4.9.0.1}%
+\contentsline {section}{\numberline {4.10}R}{154}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Python}{155}{section.4.11}%
+\contentsline {subsubsection}{\numberline {4.11.0.1}Two Categorical Variables}{156}{subsubsection.4.11.0.1}%
+\contentsline {section}{\numberline {4.12}R}{157}{section.4.12}%
+\contentsline {section}{\numberline {4.13}Python}{160}{section.4.13}%
+\contentsline {subsection}{\numberline {4.13.1}Histogram}{162}{subsection.4.13.1}%
+\contentsline {subsubsection}{\numberline {4.13.1.1}One Continuous Variable}{162}{subsubsection.4.13.1.1}%
+\contentsline {section}{\numberline {4.14}R}{162}{section.4.14}%
+\contentsline {section}{\numberline {4.15}Python}{163}{section.4.15}%
+\contentsline {subsubsection}{\numberline {4.15.0.1}One Continuous and One Categorical Variable}{164}{subsubsection.4.15.0.1}%
+\contentsline {section}{\numberline {4.16}R}{164}{section.4.16}%
+\contentsline {section}{\numberline {4.17}Python}{165}{section.4.17}%
+\contentsline {subsection}{\numberline {4.17.1}Density Plot}{166}{subsection.4.17.1}%
+\contentsline {subsubsection}{\numberline {4.17.1.1}One Continuous Variable}{166}{subsubsection.4.17.1.1}%
+\contentsline {section}{\numberline {4.18}R}{166}{section.4.18}%
+\contentsline {section}{\numberline {4.19}Python}{167}{section.4.19}%
+\contentsline {subsubsection}{\numberline {4.19.0.1}Two Continuous Variables}{168}{subsubsection.4.19.0.1}%
+\contentsline {section}{\numberline {4.20}R}{168}{section.4.20}%
+\contentsline {section}{\numberline {4.21}Python}{169}{section.4.21}%
+\contentsline {subsubsection}{\numberline {4.21.0.1}One Continuous Variable and One Categorical Variable}{170}{subsubsection.4.21.0.1}%
+\contentsline {section}{\numberline {4.22}R}{170}{section.4.22}%
+\contentsline {section}{\numberline {4.23}Python}{172}{section.4.23}%
+\contentsline {subsection}{\numberline {4.23.1}Point Plot}{174}{subsection.4.23.1}%
+\contentsline {subsubsection}{\numberline {4.23.1.1}One Categorical and One Continuous Variable}{174}{subsubsection.4.23.1.1}%
+\contentsline {section}{\numberline {4.24}R}{174}{section.4.24}%
+\contentsline {section}{\numberline {4.25}Python}{176}{section.4.25}%
+\contentsline {subsubsection}{\numberline {4.25.0.1}Two Categorical Variables and One Continuous Variable}{177}{subsubsection.4.25.0.1}%
+\contentsline {section}{\numberline {4.26}R}{177}{section.4.26}%
+\contentsline {section}{\numberline {4.27}Python}{179}{section.4.27}%
+\contentsline {subsection}{\numberline {4.27.1}Box Plot}{180}{subsection.4.27.1}%
+\contentsline {section}{\numberline {4.28}R}{180}{section.4.28}%
+\contentsline {section}{\numberline {4.29}Python}{183}{section.4.29}%
+\contentsline {subsection}{\numberline {4.29.1}Scatter Plot}{188}{subsection.4.29.1}%
+\contentsline {section}{\numberline {4.30}R}{188}{section.4.30}%
+\contentsline {section}{\numberline {4.31}Python}{189}{section.4.31}%
+\contentsline {subsection}{\numberline {4.31.1}Regression Plot}{190}{subsection.4.31.1}%
+\contentsline {section}{\numberline {4.32}R}{190}{section.4.32}%
+\contentsline {section}{\numberline {4.33}Python}{192}{section.4.33}%
+\contentsline {section}{\numberline {4.34}Exercises \# 01}{197}{section.4.34}%
+\contentsline {section}{\numberline {4.35}Interactive Visualization}{197}{section.4.35}%
+\contentsline {section}{\numberline {4.36}R}{198}{section.4.36}%
+\contentsline {section}{\numberline {4.37}Python}{201}{section.4.37}%
+\contentsline {section}{\numberline {4.38}Plotnine}{202}{section.4.38}%
+\contentsline {section}{\numberline {4.39}Exercises \# 02}{203}{section.4.39}%
+\contentsline {chapter}{\numberline {5}Dashboard for Visualization}{205}{chapter.5}%
+\contentsline {section}{\numberline {5.1}What is Dashboard?}{205}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Importance of Dashboard}{206}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Interactive Dashboard}{206}{section.5.3}%
+\contentsline {section}{\numberline {5.4}\texttt {Quarto} - R and Python Dashboard}{206}{section.5.4}%
+\contentsline {section}{\numberline {5.5}\texttt {Vizro} - Python Dashboard}{208}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Standalone Page on Vizro Dashboard (Example \# 01)}{209}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Standalone Page on Vizro Dashboard (Example \# 02)}{210}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Multiple Pages on Vizro Dashboard}{211}{subsection.5.5.3}%
+\contentsline {section}{\numberline {5.6}Conclusions}{213}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Exercises}{213}{section.5.7}%
+\contentsline {chapter}{\numberline {6}Data Management in Accounting}{215}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Data Management}{215}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Relational Database}{216}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Relational Database Management Systems (RDBMS)}{216}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Creating a Relational Database Using \texttt {PostgreSQL}}{216}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Installing PostgreSQL}{217}{subsection.6.4.1}%
+\contentsline {section}{\numberline {6.5}Connecting to the Relational Database}{227}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}Connection using SQL Shell (\texttt {psql})}{228}{subsection.6.5.1}%
+\contentsline {subsection}{\numberline {6.5.2}Connection using Command Shell (\texttt {cmd})}{233}{subsection.6.5.2}%
+\contentsline {section}{\numberline {6.6}Windows}{233}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Mac}{234}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Dealing with the Database}{235}{section.6.8}%
+\contentsline {subsection}{\numberline {6.8.1}Creating a Database and Tables inside the Database}{236}{subsection.6.8.1}%
+\contentsline {subsection}{\numberline {6.8.2}Querying the Database}{240}{subsection.6.8.2}%
+\contentsline {subsection}{\numberline {6.8.3}Saving a Database from PostgreSQL}{241}{subsection.6.8.3}%
+\contentsline {subsection}{\numberline {6.8.4}Uploading a Database to PostgreSQL}{242}{subsection.6.8.4}%
+\contentsline {section}{\numberline {6.9}Windows}{242}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Mac}{243}{section.6.10}%
+\contentsline {section}{\numberline {6.11}Querying PostgreSQL Database Using \texttt {R}}{244}{section.6.11}%
+\contentsline {section}{\numberline {6.12}Querying PostgreSQL Database Using \texttt {Python}}{247}{section.6.12}%
+\contentsline {section}{\numberline {6.13}Online Analytical Processing (OLAP) Database Management System}{253}{section.6.13}%
+\contentsline {section}{\numberline {6.14}Using DuckDB Database in \texttt {R}}{254}{section.6.14}%
+\contentsline {subsection}{\numberline {6.14.1}EDA on DuckDB Database Tables}{255}{subsection.6.14.1}%
+\contentsline {section}{\numberline {6.15}Using DuckDB Database in \texttt {Python}}{256}{section.6.15}%
+\contentsline {section}{\numberline {6.16}Conclusion}{258}{section.6.16}%
+\contentsline {part}{\numberline {III}Part III: Predictive and Prescriptive Analytics}{261}{part.3}%
+\contentsline {chapter}{\numberline {7}Predictive Modeling - Linear Regression}{263}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Introduction}{263}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Regression Analysis}{263}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Simple Linear Regression}{263}{subsection.7.2.1}%
+\contentsline {section}{\numberline {7.3}R}{264}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Python}{265}{section.7.4}%
+\contentsline {section}{\numberline {7.5}R}{265}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Python}{266}{section.7.6}%
+\contentsline {section}{\numberline {7.7}R}{267}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Python}{268}{section.7.8}%
+\contentsline {section}{\numberline {7.9}R}{269}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Python}{272}{section.7.10}%
+\contentsline {subsection}{\numberline {7.10.1}Evaluating Linear Regression Models - Assessing the Fitness}{274}{subsection.7.10.1}%
+\contentsline {subsubsection}{\numberline {7.10.1.1}F-statistic and Overall P-value}{274}{subsubsection.7.10.1.1}%
+\contentsline {subsubsection}{\numberline {7.10.1.2}Coefficient of Determination (\(R^2\)) and Adjusted \(R^2\)}{275}{subsubsection.7.10.1.2}%
+\contentsline {subsubsection}{\numberline {7.10.1.3}P-value of Parameter Estimates}{275}{subsubsection.7.10.1.3}%
+\contentsline {subsubsection}{\numberline {7.10.1.4}Residual Standard Error (RSE)}{275}{subsubsection.7.10.1.4}%
+\contentsline {subsection}{\numberline {7.10.2}Assumptions of Linear Regression}{275}{subsection.7.10.2}%
+\contentsline {section}{\numberline {7.11}R}{276}{section.7.11}%
+\contentsline {section}{\numberline {7.12}Python}{277}{section.7.12}%
+\contentsline {section}{\numberline {7.13}R}{281}{section.7.13}%
+\contentsline {section}{\numberline {7.14}Python}{281}{section.7.14}%
+\contentsline {section}{\numberline {7.15}R}{282}{section.7.15}%
+\contentsline {section}{\numberline {7.16}Python}{283}{section.7.16}%
+\contentsline {section}{\numberline {7.17}R}{284}{section.7.17}%
+\contentsline {section}{\numberline {7.18}Python}{286}{section.7.18}%
+\contentsline {section}{\numberline {7.19}R}{287}{section.7.19}%
+\contentsline {section}{\numberline {7.20}Python}{290}{section.7.20}%
+\contentsline {subsubsection}{\numberline {7.20.0.1}Testing All Assumptions Together}{292}{subsubsection.7.20.0.1}%
+\contentsline {subsection}{\numberline {7.20.1}Multiple Linear Regression}{292}{subsection.7.20.1}%
+\contentsline {section}{\numberline {7.21}R}{293}{section.7.21}%
+\contentsline {section}{\numberline {7.22}Python}{294}{section.7.22}%
+\contentsline {subsubsection}{\numberline {7.22.0.1}Relation Between Tips and Total Bill in Restaurant}{295}{subsubsection.7.22.0.1}%
+\contentsline {section}{\numberline {7.23}R}{295}{section.7.23}%
+\contentsline {section}{\numberline {7.24}Python}{301}{section.7.24}%
+\contentsline {section}{\numberline {7.25}Identifying Infuential Observations}{310}{section.7.25}%
+\contentsline {section}{\numberline {7.26}R}{310}{section.7.26}%
+\contentsline {section}{\numberline {7.27}Python}{311}{section.7.27}%
+\contentsline {section}{\numberline {7.28}R}{313}{section.7.28}%
+\contentsline {section}{\numberline {7.29}Python}{313}{section.7.29}%
+\contentsline {section}{\numberline {7.30}Time Series Analysis}{315}{section.7.30}%
+\contentsline {section}{\numberline {7.31}Conclusion}{315}{section.7.31}%
+\contentsline {section}{Exercises}{315}{section*.66}%
+\contentsline {chapter}{\numberline {8}Prescriptive Analytics in Accounting}{317}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Decision Analysis}{317}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Optimization Techniques}{317}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Scenario Planning}{317}{section.8.3}%
+\contentsline {part}{\numberline {IV}Part IV: Advanced Techniques and Applications}{319}{part.4}%
+\contentsline {chapter}{\numberline {9}Web Scraping and Textual Analytics}{321}{chapter.9}%
+\contentsline {section}{\numberline {9.1}What is Web Scraping?}{321}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Legal and Ethical Consideration of Web Scraping}{321}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}Legal Framework of Web Scraping}{322}{subsection.9.2.1}%
+\contentsline {subsection}{\numberline {9.2.2}Ethical Considerations of Web Scraping}{322}{subsection.9.2.2}%
+\contentsline {section}{\numberline {9.3}Understanding HTML and CSS Selectors}{323}{section.9.3}%
+\contentsline {section}{\numberline {9.4}An Overview of Beautiful Soup}{324}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}An Example of Web Scraping}{326}{subsection.9.4.1}%
+\contentsline {section}{\numberline {9.5}Searching the Elements of Tags}{329}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Scrape a Website Using BeautifulSoup}{330}{section.9.6}%
+\contentsline {subsection}{\numberline {9.6.1}Putting All of the Above Actions Together}{334}{subsection.9.6.1}%
+\contentsline {subsection}{\numberline {9.6.2}Doing the Same Things for All Pages}{336}{subsection.9.6.2}%
+\contentsline {section}{\numberline {9.7}Conclusion}{338}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Natural Language Processing (NLP)}{339}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Introduction}{339}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Python Libraries for NLP}{339}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Steps in NLP}{340}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Preprocessing}{340}{subsection.10.3.1}%
+\contentsline {subsubsection}{\numberline {10.3.1.1}Tokenization}{341}{subsubsection.10.3.1.1}%
+\contentsline {subsubsection}{\numberline {10.3.1.2}Removing Punctuation}{342}{subsubsection.10.3.1.2}%
+\contentsline {subsubsection}{\numberline {10.3.1.3}Filtering Stop Words}{342}{subsubsection.10.3.1.3}%
+\contentsline {subsubsection}{\numberline {10.3.1.4}Stemming}{343}{subsubsection.10.3.1.4}%
+\contentsline {subsubsection}{\numberline {10.3.1.5}Lemmatization}{344}{subsubsection.10.3.1.5}%
+\contentsline {subsubsection}{\numberline {10.3.1.6}Other Steps in Preprocessing}{344}{subsubsection.10.3.1.6}%
+\contentsline {section}{\numberline {10.4}Visualization of Words}{345}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}Word Cloud}{345}{subsection.10.4.1}%
+\contentsline {subsection}{\numberline {10.4.2}Bar Diagram of Word Frequency}{346}{subsection.10.4.2}%
+\contentsline {section}{\numberline {10.5}Vectorization of Text}{347}{section.10.5}%
+\contentsline {subsection}{\numberline {10.5.1}Bag of Words (BoW)}{348}{subsection.10.5.1}%
+\contentsline {subsection}{\numberline {10.5.2}Term Frequency-Inverse Document Frequency (TF-IDF)}{348}{subsection.10.5.2}%
+\contentsline {section}{\numberline {10.6}sklearn}{349}{section.10.6}%
+\contentsline {section}{\numberline {10.7}gensim}{351}{section.10.7}%
+\contentsline {subsection}{\numberline {10.7.1}Word Embeddings}{353}{subsection.10.7.1}%
+\contentsline {subsection}{\numberline {10.7.2}Doc2Vec}{354}{subsection.10.7.2}%
+\contentsline {subsection}{\numberline {10.7.3}BERT (Bidirectional Encoder Representations from Transformers)}{355}{subsection.10.7.3}%
+\contentsline {section}{\numberline {10.8}Topic Modeling}{355}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Sentiment Analysis}{363}{section.10.9}%
+\contentsline {section}{\numberline {10.10}Readability Index}{364}{section.10.10}%
+\contentsline {section}{\numberline {10.11}Text Similarity}{367}{section.10.11}%
+\contentsline {section}{\numberline {10.12}Conclusion}{369}{section.10.12}%
+\contentsline {chapter}{\numberline {11}Machine Learning}{371}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Introduction}{371}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Importance of Machine Learning in Accounting}{373}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Types of Machine Learning}{373}{section.11.3}%
+\contentsline {subsection}{\numberline {11.3.1}Supervised Machine Learning}{374}{subsection.11.3.1}%
+\contentsline {subsection}{\numberline {11.3.2}Unsupervised Machine Learning}{375}{subsection.11.3.2}%
+\contentsline {subsection}{\numberline {11.3.3}Reinforcement Learning}{376}{subsection.11.3.3}%
+\contentsline {subsection}{\numberline {11.3.4}Comparison of the Three Types of Machine Learning}{377}{subsection.11.3.4}%
+\contentsline {subsection}{\numberline {11.3.5}Choosing an Approach}{377}{subsection.11.3.5}%
+\contentsline {section}{\numberline {11.4}Roadmap for Building ML Systems}{378}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Example of a Machine Learning System}{378}{section.11.5}%
+\contentsline {subsection}{\numberline {11.5.1}Preprocessing Data}{378}{subsection.11.5.1}%
+\contentsline {subsection}{\numberline {11.5.2}Declaring Feature Vector and Target Vector}{386}{subsection.11.5.2}%
+\contentsline {subsection}{\numberline {11.5.3}Training and Testing Dataset}{387}{subsection.11.5.3}%
+\contentsline {subsection}{\numberline {11.5.4}Feature Engineering}{388}{subsection.11.5.4}%
+\contentsline {section}{\numberline {11.6}Machine Learning Algorithms}{393}{section.11.6}%
+\contentsline {subsection}{\numberline {11.6.1}K Nearnest Neighbor (KNN) Algorithm}{393}{subsection.11.6.1}%
+\contentsline {subsection}{\numberline {11.6.2}Building First KNN Model}{397}{subsection.11.6.2}%
+\contentsline {subsection}{\numberline {11.6.3}Model Evaluation (Accuracy Score)}{399}{subsection.11.6.3}%
+\contentsline {subsection}{\numberline {11.6.4}Overfitting and Underfitting}{400}{subsection.11.6.4}%
+\contentsline {subsection}{\numberline {11.6.5}Comparing Model Accuracy with Null Accuracy}{401}{subsection.11.6.5}%
+\contentsline {subsection}{\numberline {11.6.6}Rebuild KNN Classification Model Using Different Values of K}{401}{subsection.11.6.6}%
+\contentsline {subsubsection}{\numberline {11.6.6.1}Rebuild KNN Classification Model Using K=6}{402}{subsubsection.11.6.6.1}%
+\contentsline {subsubsection}{\numberline {11.6.6.2}Rebuild KNN Classification Model Using K=7}{402}{subsubsection.11.6.6.2}%
+\contentsline {subsubsection}{\numberline {11.6.6.3}Rebuild KNN Classification Model Using K=8}{403}{subsubsection.11.6.6.3}%
+\contentsline {subsubsection}{\numberline {11.6.6.4}Rebuild KNN Classification Model Using K=9}{403}{subsubsection.11.6.6.4}%
+\contentsline {subsection}{\numberline {11.6.7}Automating the Calculation of Value \texttt {K}}{404}{subsection.11.6.7}%
+\contentsline {subsection}{\numberline {11.6.8}Hyperparameter Tuning}{405}{subsection.11.6.8}%
+\contentsline {subsection}{\numberline {11.6.9}Confusion Matrix}{407}{subsection.11.6.9}%
+\contentsline {subsection}{\numberline {11.6.10}Classification Matrices}{410}{subsection.11.6.10}%
+\contentsline {subsubsection}{\numberline {11.6.10.1}Classification Report}{410}{subsubsection.11.6.10.1}%
+\contentsline {subsubsection}{\numberline {11.6.10.2}Classification Accuracy}{410}{subsubsection.11.6.10.2}%
+\contentsline {subsubsection}{\numberline {11.6.10.3}Classification Error}{410}{subsubsection.11.6.10.3}%
+\contentsline {subsubsection}{\numberline {11.6.10.4}Precision}{411}{subsubsection.11.6.10.4}%
+\contentsline {subsubsection}{\numberline {11.6.10.5}Recall}{411}{subsubsection.11.6.10.5}%
+\contentsline {subsubsection}{\numberline {11.6.10.6}Precision vs Recall}{411}{subsubsection.11.6.10.6}%
+\contentsline {subsubsection}{\numberline {11.6.10.7}f1-Score}{412}{subsubsection.11.6.10.7}%
+\contentsline {subsubsection}{\numberline {11.6.10.8}Support}{412}{subsubsection.11.6.10.8}%
+\contentsline {subsubsection}{\numberline {11.6.10.9}True Positive Rate}{412}{subsubsection.11.6.10.9}%
+\contentsline {subsubsection}{\numberline {11.6.10.10}False Positive Rate}{412}{subsubsection.11.6.10.10}%
+\contentsline {subsubsection}{\numberline {11.6.10.11}Specificity (True Negative Rate)}{413}{subsubsection.11.6.10.11}%
+\contentsline {subsubsection}{\numberline {11.6.10.12}Adjusting the Classification Threshold Level}{413}{subsubsection.11.6.10.12}%
+\contentsline {subsection}{\numberline {11.6.11}ROC (Receiver Operating Characteristics) - AUC (Area Under ROC Curve) Curve}{416}{subsection.11.6.11}%
+\contentsline {subsubsection}{\numberline {11.6.11.1}ROC Curve}{416}{subsubsection.11.6.11.1}%
+\contentsline {subsubsection}{\numberline {11.6.11.2}ROC AUC}{417}{subsubsection.11.6.11.2}%
+\contentsline {subsection}{\numberline {11.6.12}Cross Validation}{418}{subsection.11.6.12}%
+\contentsline {subsubsection}{\numberline {11.6.12.1}Holdout Cross Validation}{418}{subsubsection.11.6.12.1}%
+\contentsline {subsubsection}{\numberline {11.6.12.2}K-fold Cross Validation}{419}{subsubsection.11.6.12.2}%
+\contentsline {subsubsection}{\numberline {11.6.12.3}Leave-One-Out (LOO) Cross Validation}{420}{subsubsection.11.6.12.3}%
+\contentsline {section}{\numberline {11.7}Logistic Regression - ML Algorithm for Classification}{422}{section.11.7}%
+\contentsline {subsection}{\numberline {11.7.1}Logistic Function}{422}{subsection.11.7.1}%
+\contentsline {section}{\numberline {11.8}Conclusion}{433}{section.11.8}%
+\contentsline {chapter}{\numberline {12}Forensics Analytics \& Accounting}{435}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Techniques for Fraud Detection}{435}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Risk Assessment Models}{435}{section.12.2}%
+\contentsline {section}{\numberline {12.3}Case Studies in Fraud Detection}{435}{section.12.3}%
+\contentsline {chapter}{\numberline {13}Performance Measurement and Management}{437}{chapter.13}%
+\contentsline {section}{\numberline {13.1}Key Performance Indicators (KPIs)}{437}{section.13.1}%
+\contentsline {section}{\numberline {13.2}Balanced Scorecard}{437}{section.13.2}%
+\contentsline {section}{\numberline {13.3}Financial Ratio Analysis}{437}{section.13.3}%
+\contentsline {part}{\numberline {V}Part V: Practical Considerations and Future Directions}{439}{part.5}%
+\contentsline {chapter}{\numberline {14}Regulatory and Ethical Considerations}{441}{chapter.14}%
+\contentsline {section}{\numberline {14.1}Compliance and Regulatory Requirements}{441}{section.14.1}%
+\contentsline {section}{\numberline {14.2}Ethichal Use of Data}{441}{section.14.2}%
+\contentsline {section}{\numberline {14.3}Data Privacy \& Security}{441}{section.14.3}%
+\contentsline {chapter}{\numberline {15}Future Directions in Accounting Analytics}{443}{chapter.15}%
+\contentsline {section}{\numberline {15.1}Emerging Technologies}{443}{section.15.1}%
+\contentsline {section}{\numberline {15.2}Trends \& Predictions}{443}{section.15.2}%
+\contentsline {section}{\numberline {15.3}Preparing for the Future Accounting Analytics}{443}{section.15.3}%
+\contentsline {part}{Appendices}{445}{section*.86}%
+\def \@chapapp {\appendixname }
+\contentsline {chapter}{\numberline {A}A Primer on Python}{445}{appendix.A}%
+\contentsline {section}{\numberline {A.1}What is Python?}{445}{appendix.A.1}%
+\contentsline {section}{\numberline {A.2}Data Types in Python}{445}{appendix.A.2}%
+\contentsline {section}{\numberline {A.3}Data Structures in Python}{447}{appendix.A.3}%
+\contentsline {section}{\numberline {A.4}Built-in Data Structure}{447}{appendix.A.4}%
+\contentsline {subsection}{\numberline {A.4.1}List}{447}{subsection.A.4.1}%
+\contentsline {subsubsection}{\numberline {A.4.1.1}Creating a List with Repeated Elements}{448}{subsubsection.A.4.1.1}%
+\contentsline {subsubsection}{\numberline {A.4.1.2}Accessing List Elements}{449}{subsubsection.A.4.1.2}%
+\contentsline {subsubsection}{\numberline {A.4.1.3}Adding Elements to the List}{449}{subsubsection.A.4.1.3}%
+\contentsline {subsubsection}{\numberline {A.4.1.4}Updating Elements to the List}{450}{subsubsection.A.4.1.4}%
+\contentsline {subsubsection}{\numberline {A.4.1.5}Removing Elements from the List}{450}{subsubsection.A.4.1.5}%
+\contentsline {subsection}{\numberline {A.4.2}Dictionary}{451}{subsection.A.4.2}%
+\contentsline {subsection}{\numberline {A.4.3}Tuple}{452}{subsection.A.4.3}%
+\contentsline {subsection}{\numberline {A.4.4}Set}{454}{subsection.A.4.4}%
+\contentsline {section}{\numberline {A.5}What is \texttt {Numpy}?}{454}{appendix.A.5}%
+\contentsline {subsection}{\numberline {A.5.1}Installing and Importing Numpy}{454}{subsection.A.5.1}%
+\contentsline {subsection}{\numberline {A.5.2}Some Useful \texttt {numpy} Functions for Array}{455}{subsection.A.5.2}%
+\contentsline {subsubsection}{\numberline {A.5.2.1}Array Creation}{455}{subsubsection.A.5.2.1}%
+\contentsline {subsubsection}{\numberline {A.5.2.2}Array Indexing and Selection}{458}{subsubsection.A.5.2.2}%
+\contentsline {subsubsection}{\numberline {A.5.2.3}Array Operations}{459}{subsubsection.A.5.2.3}%
+\contentsline {section}{\numberline {A.6}Functions in Python}{460}{appendix.A.6}%
+\contentsline {subsection}{\numberline {A.6.1}\texttt {for} Loop Function}{460}{subsection.A.6.1}%
+\contentsline {subsection}{\numberline {A.6.2}\texttt {map()} Function}{461}{subsection.A.6.2}%
+\contentsline {subsection}{\numberline {A.6.3}User Defined Function (Named Function)}{461}{subsection.A.6.3}%
+\contentsline {subsection}{\numberline {A.6.4}Anonymous (Lambda) Function}{462}{subsection.A.6.4}%
+\contentsline {section}{\numberline {A.7}Conclusions}{463}{appendix.A.7}%
+\contentsline {section}{Exercises}{463}{section*.89}%
+\contentsline {chapter}{\numberline {B}A Primer on R}{465}{appendix.B}%
+\contentsline {section}{\numberline {B.1}What is R?}{465}{appendix.B.1}%
+\contentsline {section}{\numberline {B.2}Packages in R}{465}{appendix.B.2}%
+\contentsline {section}{\numberline {B.3}Data Types}{466}{appendix.B.3}%
+\contentsline {section}{\numberline {B.4}Data Structure}{466}{appendix.B.4}%
+\contentsline {subsection}{\numberline {B.4.1}Vector}{466}{subsection.B.4.1}%
+\contentsline {subsection}{\numberline {B.4.2}Matrix}{469}{subsection.B.4.2}%
+\contentsline {subsection}{\numberline {B.4.3}Arrays}{469}{subsection.B.4.3}%
+\contentsline {subsection}{\numberline {B.4.4}Data Frames (tibble)}{470}{subsection.B.4.4}%
+\contentsline {subsection}{\numberline {B.4.5}Lists}{471}{subsection.B.4.5}%
+\contentsline {section}{\numberline {B.5}Indexing and Slicing Vectors}{473}{appendix.B.5}%
+\contentsline {section}{\numberline {B.6}Random Numbers}{477}{appendix.B.6}%
+\contentsline {section}{\numberline {B.7}Functions}{480}{appendix.B.7}%
+\contentsline {subsection}{\numberline {B.7.1}\texttt {for} Loop Function}{480}{subsection.B.7.1}%
+\contentsline {subsection}{\numberline {B.7.2}\texttt {map()} Function}{481}{subsection.B.7.2}%
+\contentsline {subsubsection}{\numberline {B.7.2.1}\texttt {map()} Functions with Multiple Inputs}{483}{subsubsection.B.7.2.1}%
+\contentsline {subsubsection}{\numberline {B.7.2.2}\texttt {pmap()} Functions}{485}{subsubsection.B.7.2.2}%
+\contentsline {subsection}{\numberline {B.7.3}User Defined Functions}{486}{subsection.B.7.3}%
+\contentsline {subsection}{\numberline {B.7.4}Anonymous Functions}{487}{subsection.B.7.4}%
+\contentsline {section}{\numberline {B.8}Conclusions}{488}{appendix.B.8}%
+\contentsline {section}{Exercises}{488}{section*.95}%
+\contentsline {chapter}{References}{489}{section*.95}%
+\contentsfinish 
+\providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

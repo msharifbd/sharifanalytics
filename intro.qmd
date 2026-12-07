@@ -3,19 +3,21 @@ title: "Overview of Accounting Analytics"
 format: html
 ---
 
-## Introduction
 
-Learning Objectives of the Chapter - {.unnumbered}
 
+::: {.callout-note}
+
+## Learning Objectives
 At the End of the Chapter, Students should be Able to -
 
 -   Gain an understanding about the uses and importance of data analytics in organizations
-
 -   Gain an understanding about the uses and importance of data analytics in Accounting
-
 -   Different characteristics of big data
-
 -   How data analytics are impacting different disciplines of accounting
+:::
+
+
+## Data Analytics & Big Data 
 
 ::: {style="text-align: justify"}
      Given the availability of vast amount of data, companies in numerous industries exploit such data for competitive advantage, aiming to either increase revenues or decrease costs. Data Driven Decisions (DDD) are making significant differences in productivity, on Return on Assets (ROA), Return on Equity (ROE), asset utilization, and on market value [@provost_data_2013]. Firms using data analytics in their operations can outperform their competitors by 5% in productivity and 6% in profitability [@barton_making_2012]. In 2017, 53% companies have adopted big data, as compared to only 17% in 2015 [@columbus_53_2017]. Additionally, regulators are increasingly calling for organizations to use analytics [@protiviti_embracing_2017]. This evolving landascape in industry emphasizes the significance of data analytics in organizations.

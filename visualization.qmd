@@ -3,24 +3,17 @@ title: "Data Visualization"
 format: html
 ---
 
-### Learning Objectives of the Chapter {.unnumbered}
-
-::: {.callout-note title = "Learning Objectives" collapse = "true"}
-::: {style="text-align: justify"}
+::: {.callout-note}
+## Learning Objectives
 At the End of the Chapter, Students should be Able to -
 
--   Understand the Meaning of Visualization
-
--   Recognize the Importance of Visualization
-
--   Explore Different R and Python Packages for Visualization
-
--   Prepare  Different Types of Visualizations for Different Types of Data
-
--   Prepare Interactive Visualization
+- Understand the Meaning of Visualization
+- Recognize the Importance of Visualization
+- Explore Different R and Python Packages for Visualization
+- Prepare  Different Types of Visualizations for Different Types of Data
+- Prepare Interactive Visualization
 :::
 
-::: 
 
 ## What is Visualization?
 

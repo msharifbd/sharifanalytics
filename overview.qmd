@@ -3,31 +3,23 @@ title: "Overview of Accounting Analytics"
 format: html
 ---
 
+
+
 > The world's most valuable resource is no longer oil, but data [@the_economist_worlds_2017].
 
 > AI is ... also reshaping the skillset required in the accounting profession. Today's accountants need to be tech-savvy, with a keen understanding of how AI tools work and how they can be applied in various accounting scenarios [@sahota2024dawn].
 
-### Learning Objectives of the Chapter {.unnumbered}
 
-
-::: {.callout-note title = "Learning Objectives" collapse = "false"}
-
-::: {style="text-align: justify"}
+::: {.callout-note}
+## Learning Objectives
 At the End of the Chapter, Students should be Able to -
 
--   Gain an understanding about the uses and importance of data analytics in organizations
-
--   Gain an understanding about the uses and importance of data analytics in Accounting
-
--   Identify different characteristics of big data
-
--   Know how data analytics are impacting different disciplines of accounting
-
--   Know the types of Data Analytics
-
--   Know the Data Analytics Process
-:::
-
+- Gain an understanding about the uses and importance of data analytics in organizations
+- Gain an understanding about the uses and importance of data analytics in Accounting
+- Identify different characteristics of big data
+- Know how data analytics are impacting different disciplines of accounting
+- Know the types of Data Analytics
+- Know the Data Analytics Process
 :::
 
 ## Data Analytics & Big Data
@@ -124,6 +116,9 @@ Data analytics in Management Accounnting - A. will contribute to the development
      @rose_when_2017 found that the timing of the introduction of data analytics tools into the audit process affects the evaluation of evidence and professional judgment. @barr-pulliam_audit_2023 found that jurors consider auditors more negligent when they use traditional auditing technique rather than audit data analytics techniques. Additionally, they confirmed that audit data analytics tools increase the perceptions of audit quality. @schneider_infer_2015 suggest that data analytics can be used by auditors to evaluate the internal control effectiveness and policy compliance. They further suggest that by analyzing unusual data flows, unexpected large volumes of data, high frequency transactions, or duplicate vendor payments, auditors can better detect fraud.
 :::
 
+
+
+
 ### Data Analytics in Tax Accounting
 
 ::: {style="text-align: justify"}
@@ -212,6 +207,8 @@ Data analytics in Management Accounnting - A. will contribute to the development
      
 :::
 
+
+
 ## Analytics Mindset
 
 ::: {style="text-align: justify"}
@@ -292,6 +289,6 @@ Data analytics in Management Accounnting - A. will contribute to the development
      A **data analyst** is a professional who collects, cleans, and organizes data to produce insights that support business decisions. This role typically involves working with data from multiple sources, applying statistical and analytical techniques to identify trends and patterns, and translating those findings into clear reports, dashboards, and visualizations for nontechnical stakeholders. Data analysts often collaborate closely with business teams to clarify questions, define key performance indicators, and recommend data‑driven improvements to processes, products, or strategies, making them a central link between raw data and actionable decision‑making.
 
      A **data scientist** is a specialist who uses advanced statistical modeling, machine learning, and programming to extract deeper patterns and predictive insights from large, complex datasets. Data scientists design experiments and build models, validate them using rigorous evaluation techniques, and then deploy or operationalize these models to support strategic decisions and automated systems. They typically work end‑to‑end across the data lifecycle—exploring data, engineering features, selecting algorithms, and interpreting results—while collaborating with business stakeholders and engineering teams to ensure that their solutions are both technically sound and aligned with organizational goals.
-
-
 ::: 
+
+

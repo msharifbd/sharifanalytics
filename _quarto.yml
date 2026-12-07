@@ -62,7 +62,7 @@ book:
     
     
     
-  site-url: https://analyticsforaccountingdata.netlify.app/
+  site-url: https:github.io 
   repo-url: https://github.com/msharifbd/sharifanalytics
   repo-actions: [edit, issue, source]
   repo-branch: main
